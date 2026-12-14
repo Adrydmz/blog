@@ -1,0 +1,23 @@
+# Entorno virtual y Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Variables de entorno y base de datos local
+.env
+db.sqlite3
+
+# Archivos estáticos recolectados para producción
+staticfiles/
+
+# Pruebas y cobertura
+.coverage
+htmlcov/
+
+# Editores / Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
